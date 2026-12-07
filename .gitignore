@@ -1,0 +1,13 @@
+/requirements.json
+/competition.json
+/rules.txt
+/resolution.txt
+/kit-RULES.txt
+/rival-titles.txt
+/oc-prompt*.txt
+/sol-run*.log
+/still-*.png
+/audio.wav
+__pycache__/
+/_render/
+/_verify/
